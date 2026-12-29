@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <title>Responsive portfolio website Anid - Bedimcode</title>
+</head>
+<body>
+  <div class="blob"></div>
+  <div class="cursor"></div>
+
+  <!--==================== HEADER ====================-->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">VENKAT VISHAL V K</a>
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">About Me</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <button class="nav__close" id="nav-close" aria-label="Close menu"><i class="ri-close-line"></i></button>
+      </div>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu"><i class="ri-menu-3-line"></i></button>
+    </nav>
+  </header>
+
+  <main class="main">
+    <!--==================== HOME ====================-->
+    <section class="home section">
+      <div class="home__container container grid">
+        <div class="home__image">
+          <img src="assets/img/right.png" alt="Anid Wrooks" class="home__img">
+        </div>
+        <div class="home__data">
+          <h3 class="home__greeting">Hello, I'm</h3>
+          <h1 class="home__name">Venkat <br>Vishal V K</h1>
+        </div>
+        <div class="home__info">
+          <h3 class="home__split">Entry-Level</h3>
+          <h1 class="home__profession"><span class="home__profession-2">Software Engineer</span></h1>
+        </div>
+        <div class="home__social">
+          <a href="https://www.linkedin.com/in/venkat-vishal-ba395b318/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-box-line"></i></a>
+          <a href="https://github.com/VenkatVishal-VK" target="_blank" rel="noopener" aria-label="GitHub"><i class="ri-github-line"></i></a>
+      
+        </div>
+        <a href="assets\pdf\Master_CV_Design_Dev.pdf" download class="home__cv">RESUME <i class="ri-file-text-line"></i></a>
+      </div>
+    </section>
+
+    <!--==================== ABOUT ====================-->
+    <section class="about section" id="about">
+      <div class="about__container container grid">
+        <h2 class="section__title"><span>Creativity</span><br>Is My Passion</h2>
+        <img src="assets/img/left.png" alt="Anid Wrooks" class="about__img">
+        <div class="about__data">
+          <p class="about__description">I'm a <b>creative technologist</b> who builds across software, games, and design. From Python and web development to game creation and 3D art, I love turning ideas into working products. Driven by curiosity, I'm always learning new tools and skills.</p>
+          <a href="assets/pdf/Anid-Cv.pdf" download class="button">Resume <i class="ri-download-2-line"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!--==================== PROJECTS ====================-->
+    <section class="projects section" id="projects">
+      <h2 class="section__title">I Make Incredible <br><span>Projects</span></h2>
+      <div class="projects__container container">
+        <div class="swiper projects__swiper">
+          <div class="swiper-wrapper">
+            <article class="projects__card swiper-slide">
+              <img src="assets\img\image.png" alt="Barbershop website" class="projects__img">
+              <div class="projects__data">
+                <span class="projects__number">01</span>
+                <h3 class="projects__subtitle-top">App</h3>
+                <h2 class="projects__title">Multi-Media Encryption <br> Application</h2>
+                <h3 class="projects__subtitle">Technologies used</h3>
+                <p class="projects__description">HTML, CSS, JavaScript, Gsap, Swiper Js and Figma.</p>
+              </div>
+            </article>
+            <article class="projects__card swiper-slide">
+              <img src="assets\img\ai-vitual-assistant-ari.jpeg" alt="Ice cream shop interface" class="projects__img">
+              <div class="projects__data">
+                <span class="projects__number">02</span>
+                <h3 class="projects__subtitle-top">App</h3>
+                <h2 class="projects__title">Echo ~ Link<br> Personal AI Assistant</h2>
+                <h3 class="projects__subtitle">Technologies used</h3>
+                <p class="projects__description">Python, TensorFlow, NLP, Flask, and Speech Recognition.</p>
+              </div>
+            </article>
+            <article class="projects__card swiper-slide">
+              <img src="assets\img\Screenshot 2026-12-29 153313.png" alt="Ice cream shop interface" class="projects__img">
+              <div class="projects__data">
+                <span class="projects__number">03</span>
+                <h3 class="projects__subtitle-top">3D model</h3>
+                <h2 class="projects__title">Low-poly<br>aeroplane</h2>
+                <h3 class="projects__subtitle">Technologies used</h3>
+                <p class="projects__description">Blender</p>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!--==================== WORK ====================-->
+    <section class="work section">
+      <h2 class="section__title"><span>Education &</span><br> Certifications</h2>
+      <div class="work__container container">
+        <div class="work__buttons">
+          <button class="work__button work__active" data-target="#experience">Certification</button>
+          <button class="work__button" data-target="#education">Education</button>
+        </div>
+        <div class="work__content">
+          <div class="work__data work__show" id="experience">
+            <article class="work__card"><h3 class="work__title">JavaScript <br> </h3><span class="work__subtitle">Udemy</span><span class="work__year">2023</span><p class="work__description">Learned core JavaScript fundamentals including functions, DOM manipulation and events, building the foundation for my web projects.</p></article>
+            <article class="work__card"><h3 class="work__title">SQL <br> Advanced</h3><span class="work__subtitle">HackerRank</span><span class="work__year">2026</span><p class="work__description">Earned HackerRank's SQL (Advanced) certification, demonstrating strong skills in writing complex queries and working with relational databases.</p></article>
+            <article class="work__card"><h3 class="work__title">Microsoft <br> Excel</h3><span class="work__subtitle">Simplilearn SkillUp</span><span class="work__year">2025</span><p class="work__description">Learned Excel fundamentals including formulas, functions and data organization, useful for quick data analysis and reporting.</p></article>
+          </div>
+          <div class="work__data" id="education">
+            <article class="work__card"><h3 class="work__title">B.Tech <br> IT</h3><span class="work__subtitle">Panimalar Engineering College</span><span class="work__year">2023-2027</span><p class="work__description">College student, learning the basics of programming, web development, and other topics, graduating with a 7.7+ GPA.</p></article>
+            <article class="work__card"><h3 class="work__title">Schooling <br>CBSE</h3><span class="work__subtitle">Glazebrooke public school</span><span class="work__year">2020-2023</span><p class="work__description">Completed schooling in the PCM-CS stream, learning the basics of programming and database concepts, graduating with a 63.4% score.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--==================== SERVICES ====================-->
+    <section class="services section">
+      <h2 class="section__title">What I <span>Offer</span></h2>
+      <div class="services__container container grid">
+        <article class="services__card">
+          <button class="services__header" aria-expanded="false"><h3 class="services__title">Developer</h3><i class="ri-arrow-down-s-line"></i></button>
+          <div class="services__info">
+            <p class="services__description">Website creation with HTML, CSS, JavaScript. Professional websites with TypeScript, React, Node JS, and lots of creativity.</p>
+            <h4 class="services__subtitle">Skills &amp; Tools</h4>
+            <p class="services__skills">HTML - CSS - JavaScript - React - TypeScript<br>Node Js - Next Js - PHP - GitHub</p>
+          </div>
+        </article>
+        <article class="services__card">
+          <button class="services__header" aria-expanded="false"><h3 class="services__title">Design</h3><i class="ri-arrow-down-s-line"></i></button>
+          <div class="services__info">
+            <p class="services__description">Web designer with Figma and Sketch, creating motion designs with After Effects, creativity and design at its best.</p>
+            <h4 class="services__subtitle">Skills &amp; Tools</h4>
+            <p class="services__skills">Figma - Adobe XD - Photoshop - Ilustrator<br>Sketch - 3D Modeling - After Effects</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <!--==================== CONTACT ====================-->
+    <section class="contact section" id="contact">
+      <h2 class="section__title">Contact Me</h2>
+      <div class="contact__container container grid">
+        <div class="contact__data">
+          <p class="contact__description">Tell me about your next project.</p>
+          <button class="contact__button" id="copy-email" data-email="venkatvishalvk@gmail.com">Copy email <i class="ri-file-copy-line"></i></button>
+          <span class="contact__email" id="copy-msg">venkatvishalvk@gmail.com</span>
+        </div>
+        <div class="contact__info grid">
+          <div><h3 class="contact__title">Email</h3><p class="contact__address">venkatvishalvk@gmail.com</p></div>
+          <div><h3 class="contact__title">Location</h3><p class="contact__address">Tamil Nadu, India</p></div>
+          <div><h3 class="contact__title">Social Media</h3>
+            <p class="contact__links"><a href="https://www.linkedin.com/in/venkat-vishal-ba395b318/" target="_blank" rel="noopener">Linkedin</a> - <a href="https://github.com/VenkatVishal-VK" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--==================== FOOTER ====================-->
+
+  <script src="assets/js/scrollreveal.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.iife.min.js"></script>
+  <script src="assets/js/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
